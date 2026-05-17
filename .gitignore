@@ -1,0 +1,39 @@
+# Godot 4+ — editor cache (imported assets, shaders, UID cache)
+.godot/
+
+# Godot 3 legacy import folder (harmless if absent)
+.import/
+
+# Export binaries and presets (often machine-specific)
+export/
+export_presets.cfg
+
+# Translations generated from CSV
+*.translation
+
+# C# / Mono (if you add C# later)
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS / editor junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backup / swap files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# IDE (optional — remove lines you don't use)
+.idea/
+.vscode/
+*.code-workspace
